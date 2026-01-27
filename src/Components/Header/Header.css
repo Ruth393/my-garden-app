@@ -1,0 +1,64 @@
+/* Header styles for SiteHeader component */
+:root{
+  --accent: #66c269;
+  --accent-dark: #2e8a44;
+  --bg: linear-gradient(90deg,#f8fff6,#e8fff0);
+}
+
+.site-header{
+  background: var(--bg);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+  padding: 1rem 0;
+  direction: rtl; /* hebrew */
+}
+
+.site-header__inner{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.site-header__title{
+  font-size: 1.5rem;
+  margin: 0;
+  color: var(--accent-dark);
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.site-header__nav{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn{
+  background: transparent;
+  border-radius: 8px;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+
+.btn--theme{
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+  box-shadow: 0 6px 20px rgba(102,194,105,0.12);
+}
+
+.btn--theme:hover{
+  filter: brightness(0.96);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 560px){
+  .site-header__title{ font-size: 1.125rem; }
+  .site-header__inner{ padding: 0 0.75rem; }
+  .btn{ padding: 0.35rem 0.55rem; }
+}
